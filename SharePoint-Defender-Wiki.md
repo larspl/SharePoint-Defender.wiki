@@ -4,4 +4,6 @@ Collection for PowerShell Scripts to get a better Collaboration between SharePoi
 
 feel free to use.. 
 
-happy shareing
+sharing is caring .. so enjoy 
+
+Cheers Lars Platzdasch feel free to contact me.. 
